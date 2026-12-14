@@ -1,0 +1,11 @@
+# Build artifacts
+build/
+*.bin
+*.elf
+*.hex
+.pio/
+.vscode/
+*.o
+
+# Local generator source snapshot (not part of the project)
+.source.md
